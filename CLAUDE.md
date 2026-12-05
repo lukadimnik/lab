@@ -18,8 +18,3 @@ A personal homelab / infrastructure-as-code learning repo. There is no applicati
 - Helm charts (`homarr`, the monitoring stack) are installed manually — only `values.yaml` files live in the repo, not install commands. Don't invent `helm install` release/repo names; ask if one is needed.
 - No linter, formatter, or CI is configured anywhere. Don't assume `terraform fmt`, `yamllint`, etc. run automatically.
 - `kubernetes-in-the-cloud/phase-1/vm.tf` hardcodes an Azure `subscription_id` and references local SSH key paths (`~/.ssh/mercury*`). Treat these as identifying/sensitive — don't copy them into other files, examples, or commit messages beyond what's already there.
-
-## Commit conventions
-
-- Use [Conventional Commits](https://www.conventionalcommits.org/) (`feat:`, `fix:`, `chore:`, etc.) for commit messages.
-- Keep commits small and logical — one change per commit, not batched unrelated edits.
